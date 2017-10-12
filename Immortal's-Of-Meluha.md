@@ -15,4 +15,8 @@
 * periphery - Outer area of an Object.
 * enormous - huge,very large in size.
 * reinforce - strengthen.
-* 
+* intrigued - curiosity,interest of,fascinate.
+* summit - top,crown,apex,apogee
+* marvel - be filled with wonder and astonishment,A wonderful or astonishing thing.
+* conspicuous: clearly visible.
+
