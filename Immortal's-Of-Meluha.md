@@ -14,4 +14,5 @@
 * spike - sharp increase in magnitude.
 * periphery - Outer area of an Object.
 * enormous - huge,very large in size.
-* reinforce - strengthen
+* reinforce - strengthen.
+* 
